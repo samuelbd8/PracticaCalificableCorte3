@@ -9,20 +9,58 @@ package modelo;
  * @author samue
  */
 
-public class Estudiante extends Persona implements IEvaluable {
 
+public class Estudiante implements IEvaluable {
+
+    private int codigo;
+    private String nombre;
     private double notaDesarrollo;
     private double notaMatematica;
 
-    public Estudiante(int codigo,
+    public Estudiante(
+            int codigo,
             String nombre,
             double notaDesarrollo,
             double notaMatematica) {
 
-        super(codigo, nombre);
-
+        this.codigo = codigo;
+        this.nombre = nombre;
         this.notaDesarrollo = notaDesarrollo;
         this.notaMatematica = notaMatematica;
+    }
+
+    public int getCodigo() {
+        return codigo;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public double getNotaDesarrollo() {
+        return notaDesarrollo;
+    }
+
+    public double getNotaMatematica() {
+        return notaMatematica;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void setNotaDesarrollo(
+            double notaDesarrollo) {
+
+        this.notaDesarrollo =
+                notaDesarrollo;
+    }
+
+    public void setNotaMatematica(
+            double notaMatematica) {
+
+        this.notaMatematica =
+                notaMatematica;
     }
 
     @Override
@@ -43,28 +81,15 @@ public class Estudiante extends Persona implements IEvaluable {
         return "NO APRUEBA";
     }
 
-    public double getNotaDesarrollo() {
-        return notaDesarrollo;
-    }
-
-    public void setNotaDesarrollo(double notaDesarrollo) {
-        this.notaDesarrollo = notaDesarrollo;
-    }
-
-    public double getNotaMatematica() {
-        return notaMatematica;
-    }
-
-    public void setNotaMatematica(double notaMatematica) {
-        this.notaMatematica = notaMatematica;
-    }
-
     @Override
     public String toString() {
 
-        return codigo + ";"
-                + nombre + ";"
-                + notaDesarrollo + ";"
+        return codigo
+                + ";"
+                + nombre
+                + ";"
+                + notaDesarrollo
+                + ";"
                 + notaMatematica;
     }
 }

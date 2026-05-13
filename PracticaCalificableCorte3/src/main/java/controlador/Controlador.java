@@ -15,16 +15,13 @@ import modelo.GestorArchivo;
 
 public class Controlador {
 
-    private GestorArchivo gestor;
+    private GestorArchivo
+            gestorArchivo;
 
     public Controlador() {
 
-        gestor = new GestorArchivo();
-    }
-
-    public GestorArchivo getGestor() {
-
-        return gestor;
+        gestorArchivo =
+                new GestorArchivo();
     }
 
     public boolean registrar(
@@ -33,12 +30,9 @@ public class Controlador {
             double desarrollo,
             double matematica) {
 
-        if (codigo <= 21000) {
-
-            return false;
-        }
-
-        if (gestor.buscarEstudiante(codigo) != null) {
+        if (gestorArchivo
+                .buscarEstudiante(codigo)
+                != null) {
 
             return false;
         }
@@ -50,14 +44,17 @@ public class Controlador {
                         desarrollo,
                         matematica);
 
-        gestor.agregarEstudiante(e);
+        gestorArchivo
+                .agregarEstudiante(e);
 
         return true;
     }
 
-    public Estudiante consultar(int codigo) {
+    public Estudiante consultar(
+            int codigo) {
 
-        return gestor.buscarEstudiante(codigo);
+        return gestorArchivo
+                .buscarEstudiante(codigo);
     }
 
     public boolean actualizar(
@@ -67,17 +64,21 @@ public class Controlador {
             double matematica) {
 
         Estudiante e =
-                gestor.buscarEstudiante(codigo);
+                gestorArchivo
+                        .buscarEstudiante(codigo);
 
         if (e != null) {
 
             e.setNombre(nombre);
 
-            e.setNotaDesarrollo(desarrollo);
+            e.setNotaDesarrollo(
+                    desarrollo);
 
-            e.setNotaMatematica(matematica);
+            e.setNotaMatematica(
+                    matematica);
 
-            gestor.guardarDatos();
+            gestorArchivo
+                    .guardarDatos();
 
             return true;
         }
@@ -85,8 +86,16 @@ public class Controlador {
         return false;
     }
 
-    public boolean eliminar(int codigo) {
+    public boolean eliminar(
+            int codigo) {
 
-        return gestor.eliminarEstudiante(codigo);
+        return gestorArchivo
+                .eliminarEstudiante(codigo);
+    }
+
+    public GestorArchivo
+            getGestorArchivo() {
+
+        return gestorArchivo;
     }
 }
