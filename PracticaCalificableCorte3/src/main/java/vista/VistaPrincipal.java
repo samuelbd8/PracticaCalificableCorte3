@@ -248,7 +248,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
 
         jLabel14.setText("-----------------------------------------------------------------------------------------");
 
-        jLabel15.setText("-----------------------------------------------------------------------------------------");
+        jLabel15.setText("------------------------------------------------------------------------------------------");
 
         btnConsultar.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         btnConsultar.setText("Consultar");
@@ -349,7 +349,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
 
         jLabel21.setText("Nota desarrollo:");
 
-        jLabel22.setText("----------------------------------------------------------------------------------");
+        jLabel22.setText("--------------------------------------------------------------------------------------");
 
         btnActualizar.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         btnActualizar.setText("Actualizar");
@@ -367,7 +367,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
                 .addGroup(jPanel9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(jPanel9Layout.createSequentialGroup()
                         .addGap(20, 20, 20)
-                        .addComponent(jLabel22, javax.swing.GroupLayout.DEFAULT_SIZE, 413, Short.MAX_VALUE))
+                        .addComponent(jLabel22, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                     .addGroup(jPanel9Layout.createSequentialGroup()
                         .addGap(95, 95, 95)
                         .addComponent(jLabel13)
@@ -452,9 +452,9 @@ public class VistaPrincipal extends javax.swing.JFrame {
 
         jLabel12.setText("Código:");
 
-        jLabel16.setText("----------------------------------------------------------------------------------");
+        jLabel16.setText("-----------------------------------------------------------------------------------------");
 
-        jLabel17.setText("----------------------------------------------------------------------------------");
+        jLabel17.setText("---------------------------------------------------------------------------------------");
 
         btnEliminar.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         btnEliminar.setText("Eliminar");
@@ -487,12 +487,12 @@ public class VistaPrincipal extends javax.swing.JFrame {
                         .addGap(0, 0, Short.MAX_VALUE))
                     .addGroup(jPanel8Layout.createSequentialGroup()
                         .addGap(15, 15, 15)
-                        .addComponent(jLabel17, javax.swing.GroupLayout.DEFAULT_SIZE, 418, Short.MAX_VALUE)))
+                        .addComponent(jLabel17, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
                 .addContainerGap())
             .addGroup(jPanel8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                 .addGroup(jPanel8Layout.createSequentialGroup()
                     .addContainerGap()
-                    .addComponent(jLabel16, javax.swing.GroupLayout.DEFAULT_SIZE, 416, Short.MAX_VALUE)
+                    .addComponent(jLabel16, javax.swing.GroupLayout.PREFERRED_SIZE, 416, Short.MAX_VALUE)
                     .addContainerGap()))
         );
         jPanel8Layout.setVerticalGroup(
@@ -614,10 +614,10 @@ public class VistaPrincipal extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
                 .addComponent(jTabbedPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 451, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap())
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
