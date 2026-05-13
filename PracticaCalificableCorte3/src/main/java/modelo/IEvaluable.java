@@ -8,6 +8,10 @@ package modelo;
  *
  * @author samue
  */
-public class IEvaluable {
-    
+
+public interface IEvaluable {
+
+    double calcularDefinitivo();
+
+    String obtenerEstadoAprobacion();
 }
